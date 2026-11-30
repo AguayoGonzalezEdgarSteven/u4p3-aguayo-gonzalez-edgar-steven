@@ -23,4 +23,4 @@ Render: https://u4p3-aguayo-gonzalez-edgar-steven.onrender.com
 | 12 | Paso 13: cuenta nueva que no ve mis datos          | 01:15:00 | evidencias/13-cuenta-nueva.png   |
 | 13 | Paso 14: EXPLAIN de la consulta 3, columna key     | 01:18:00 | evidencias/14-explain.png        |
 | 14 | Paso 15: Render en vivo, /reportes/ y CSV          | 01:24:00 | evidencias/15-render.png         |
-| 15 | Despedida con resumen                              |          | —                                |
+| 15 | Despedida con resumen                              | 01:30:00 | —                                |
